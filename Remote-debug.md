@@ -14,7 +14,7 @@ Connect YtFlow proxy from the app UI as usual. All diagnostic messages and data 
 
 To inspect the packets using Wireshark, we use `text2pcap.exe` provided by Wireshark to convert the raw packets in text form to `pcap` format.
 ```cmd
-text2pcap.exe" -e 0x800 -t %%H:%%M:%%S. "PATH_TO_RAW_PACKETS\raw_packets.txt" "packets.pcap"
+text2pcap.exe -e 0x800 -t %%H:%%M:%%S. "PATH_TO_RAW_PACKETS\raw_packets.txt" "packets.pcap"
 ```
 The output file `packets.pcap` is ready for inspection.
 
