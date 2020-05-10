@@ -5,7 +5,7 @@ On your PC which connects to the same network as the device running YtFlow, star
 ```sh
 nc -klu 9000 | tee /dev/stderr | grep -P '(^000)|\d\d:' > raw_packets.txt
 ```
-Firewall settings should be configured properly if necessary.
+Firewall settings should be configured properly if necessary. If UDP host is a loopback address (`localhost`, `127.0.0.1` or `::1`), make sure to remove loopback restriction for YtFlow app.
 
 In YtFlow app UI, enter the server address (must be IP address) and port and tap "Enable".
 
