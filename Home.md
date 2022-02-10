@@ -1,5 +1,9 @@
 Welcome to the YtFlowApp wiki!
 
+# How to use
+
+Follow the in-app instructions and connect to a profile. See [Configuration Guide](https://github.com/YtFlow/YtFlowApp/wiki/Configuration-Guide) on how to set up a proxy client.
+
 # YtFlow (Legacy) and YtFlowApp (next)
 
 YtFlow (Legacy) refers to the app written in C#, composed of [YtFlowTunnel (C#)](https://github.com/YtFlow/YtFlowTunnel), [YtCrypto (C++)](https://github.com/YtFlow/YtCrypto) and [Wintun2socks (C++)](https://github.com/YtFlow/Wintun2socks). Although it has proven the possibility to run Shadowsocks on Windows Phone successfully, there are a few problems left such as bad performance and unstable connection management. Besides, the fast-evolving .NET ecosystem is the biggest blocker in that our target framework, .NET Standard 1.6, has been abandoned. This means we cannot take advantage of most actively maintained NuGet packages and [more than a half of .NET APIs][1]. More frustratingly, the .NET Native toolchain is broken and unmaintained.
