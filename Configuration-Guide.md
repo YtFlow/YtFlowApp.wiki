@@ -1,4 +1,4 @@
-The flexible and composable YtFlow configuration system allows you to customize every single bit of how YtFlowApp VPN works. For an extensive description about plugins, parameters and YtFlow internals, please refer to [YtFlowCore-Book](https://ytflow.github.io/ytflow-book) (TBD). The instructions below serves as a quick guide to spin up a working YtFlow Profile.
+The flexible and composable YtFlow configuration system allows you to customize every single bit of how YtFlowApp VPN works. For an extensive description about plugins, parameters and YtFlow internals, please refer to [YtFlowCore-Book](https://ytflow.github.io/ytflow-book). The instructions below serves as a quick guide to spin up a working YtFlow Profile.
 
 # Prerequisite
 
@@ -108,4 +108,4 @@ Go to `proxy-redir` with the default parameter:
 
 # Conclusion
 
-If all parameters are valid and correct, you should be able to connect to your proxy server with this profile. Refer to [YtFlowCore-Book](https://ytflow.github.io/ytflow-book) (TBD) for more tweaks. Join our Telegram group [YtFlow α](https://t.me/YtFlow) for help and troubleshooting.
+If all parameters are valid and correct, you should be able to connect to your proxy server with this profile. Refer to [YtFlowCore-Book](https://ytflow.github.io/ytflow-book) for more tweaks. Join our Telegram group [YtFlow α](https://t.me/YtFlow) for help and troubleshooting.
