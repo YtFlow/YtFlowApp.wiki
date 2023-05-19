@@ -2,7 +2,7 @@ Welcome to the YtFlowApp wiki!
 
 # How to use
 
-Follow the in-app instructions and connect to a profile. See [Configuration Guide](https://github.com/YtFlow/YtFlowApp/wiki/Configuration-Guide) on how to set up a proxy client.
+See [Quick Start](https://github.com/YtFlow/YtFlowApp/wiki/Quick-Start). Also see [Configuration Guide](https://github.com/YtFlow/YtFlowApp/wiki/Configuration-Guide) on how to set up an advanced proxy client.
 
 # YtFlow (Legacy) and YtFlowApp (next)
 
