@@ -1,4 +1,4 @@
-The flexible and composable YtFlow configuration system allows you to customize every single bit of how YtFlowApp VPN works. For an extensive description about plugins, parameters and YtFlow internals, please refer to [YtFlowBook](https://ytflow.github.io/ytflow-book). The instructions below serves as a quick guide to spin up a working YtFlow Profile.
+The flexible and composable YtFlow configuration system allows you to customize every single bit of how YtFlowApp VPN works. For an extensive description about plugins, parameters and YtFlow internals, please refer to [YtFlowBook]. The instructions below serves as a quick guide to spin up a working YtFlow Profile.
 
 > **Note** The instructions below apply to profiles that does not use Dynamic Outbound. We recommend using Dynamic Outbound as it is easier for users to manage multiple proxy servers, and should cover the most of simple use cases. Refer to [Quick Start](https://github.com/YtFlow/YtFlowApp/wiki/Quick-Start) on how to create a profile with Dynamic Outbound.
 
@@ -119,4 +119,4 @@ Go to `proxy-redir` with the default parameter:
 
 If all parameters are valid and correct, you should be able to connect to your proxy server with this profile. Refer to [YtFlowBook] for more tweaks. Join our Telegram group [YtFlow α](https://t.me/YtFlow) for help and troubleshooting.
 
-[YtFlowBook](https://ytflow.github.io/ytflow-book)
+[YtFlowBook]: https://ytflow.github.io/ytflow-book
