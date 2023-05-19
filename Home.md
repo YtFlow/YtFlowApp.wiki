@@ -10,7 +10,7 @@ YtFlow (Legacy) refers to the app written in C#, composed of [YtFlowTunnel (C#)]
 
 Thus, we decided to move away from .NET. The UWP app itself will be using C++/WinRT, while the VPN implementation [YtFlowCore](https://github.com/YtFlow/YtFlowCore) will be a pure-Rust library. As a result, we are able to adopt almost everything in the native world, such as OpenSSL, SQLite or Tokio, with ease. The overall performance is improved automagically without profiling and fine tuning as well.
 
-We encourage everyone to try out the brand new version by [joining in the YtFlow Beta testing program][2]. As YtFlowApp (next) is in heavy development, some features in YtFlow (Legacy) like UDP relay and outbound management etc. are still missing. You are welcome to subscribe [YtFlow β](https://t.me/YtFlowChannel) for latest development progress.
+We encourage everyone to try out the brand new version by [joining in the YtFlow Beta testing program][2]. As YtFlowApp (next) is in heavy development, some features in YtFlow (Legacy) like subscription management etc. are still missing. You are welcome to subscribe [YtFlow β](https://t.me/YtFlowChannel) for latest development progress.
 
 [1]: https://docs.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-1-6
 [2]: https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAZAAJskVm9UMThNRlZRR1E5Q1dBMjM1MjFXVEk0UDlTMS4u
